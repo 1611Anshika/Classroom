@@ -1,0 +1,116 @@
+.card{
+    height:500px;
+    width:400px;
+    border:2px solid black;
+   display:flexbox;
+   flex-direction: row;
+    border-radius:15px;
+    box-shadow:2px 4px 8px black;
+    margin:10px;
+    Transition:0.5s;
+    padding:10px
+
+}
+#conatiner{
+    width:100%;
+    height:900px;
+   
+    justify-content:space-evenly;
+    
+
+}
+img{
+    width:100%;
+    border-radius: 15px;
+}
+#luna{
+    height:500px
+}
+#bao{
+    height:640px;
+}
+.card:hover{
+    box-shadow:4px 8px 16px black;
+}
+a{
+    color:white;
+    font-style:italic;
+    text-decoration:none;
+    background-color: brown;
+}
+h1{
+    color:darkred;
+    text-align:center;
+    text-decoration: underline;
+    font-family: cursive;
+}
+#first{
+    color:brown;
+    font-family: cursive;
+    text-align: right;
+    text-decoration: underline;
+}
+.move{
+    color:darkred;
+     font-family: cursive;
+     animation: heading-animate 1s ease-in 0s infinite alternate;
+
+}
+h2{
+    color:darkred;
+    font-family:cursive;
+    text-decoration: underline; 
+}
+#love{
+    color:brown;
+    font-family: cursive;
+    text-align: right;
+    animation:love 1s ease-in 0s infinite alternate;
+}
+p{
+    color:rgb(49, 2, 2);
+     font-family: cursive;
+text-align: justify;
+     
+}
+h3{
+    color:darkred;
+    font-family: cursive;
+    text-decoration: underline;
+    text-align: center;
+} 
+@media (max-width:400px){
+    #container{
+        flex-wrap: wrap;
+    }
+}
+span{
+    color:black;
+}
+#pet{
+    text-align: center;
+}
+@keyframes heading-animate{
+ 0%{
+    text-align: left;
+ }
+ 50%{
+    text-align: center;
+ }
+ 100%{
+    text-align:right;
+ }
+}
+@keyframes love{
+    from{
+        font-size: 10px;
+    }
+    to{
+        font-size: 20px;
+    }
+}
+marquee{
+    font-size: 30px;
+    font-family: cursive;
+    color:brown
+}
